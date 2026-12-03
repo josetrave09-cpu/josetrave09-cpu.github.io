@@ -1,0 +1,78 @@
+/* Estilo de la web de @josepotrave: la misma paleta que las animaciones (estilo.py) */
+@font-face {
+  font-family: "Manrope";
+  src: url("Manrope.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  --fondo: #f7f1e6;   /* crema hueso */
+  --tinta: #2b2622;   /* gris-negro cálido */
+  --ambar: #f2b134;
+  --naranja: #ef8a3c;
+  --terracota: #d9662a;
+  --suave: #6b625a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--fondo);
+  color: var(--tinta);
+  font-family: "Manrope", system-ui, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 72px 24px 96px;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  margin: 0 0 8px;
+}
+
+h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  margin: 40px 0 8px;
+}
+
+.subtitulo {
+  color: var(--terracota);
+  font-weight: 700;
+  margin: 0 0 32px;
+}
+
+a { color: var(--terracota); font-weight: 700; }
+
+.boton {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  background: var(--naranja);
+  color: var(--tinta);
+  text-decoration: none;
+  font-weight: 800;
+}
+.boton:hover { background: var(--ambar); }
+
+footer {
+  margin-top: 64px;
+  padding-top: 16px;
+  border-top: 1px solid #e2d8c6;
+  color: var(--suave);
+  font-size: 0.9rem;
+}
+
+ul { padding-left: 1.2em; }
+li { margin-bottom: 6px; }
