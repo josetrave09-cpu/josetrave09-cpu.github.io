@@ -9,7 +9,7 @@
 <body>
   <main>
     <h1>Política de privacidad</h1>
-    <p class="subtitulo">Josepotrave métricas · Última actualización: 3 de diciembre de 2026</p>
+    <p class="subtitulo">Josepotrave métricas · Última actualización: 5 de diciembre de 2026</p>
 
     <h2>Qué es esta app</h2>
     <p>«Josepotrave métricas» es una herramienta privada. Solo la usa el creador de
@@ -27,20 +27,25 @@
       <li><strong>Instagram</strong> (API de Instagram de Meta): el nombre de usuario
         y el número de seguidores de la cuenta profesional, la lista de publicaciones y reels (tipo, fecha y
         enlace) y sus estadísticas: visualizaciones, alcance, me gusta, comentarios, compartidos, guardados y
-        tiempo medio de visualización de los reels.</li>
+        tiempo medio de visualización de los reels. También el texto de los comentarios que reciben sus
+        publicaciones, con su fecha y sus me gusta, para saber qué dudas e ideas plantea la gente.</li>
       <li><strong>TikTok</strong> (Login Kit y Display API): el nombre de la cuenta, sus seguidores, me gusta
         totales y número de vídeos, y de cada vídeo público su título, fecha, duración, enlace y contadores
         de visualizaciones, me gusta, comentarios y compartidos.</li>
     </ul>
     <p>Son datos agregados que cada plataforma ofrece al dueño de la cuenta. La app no recoge datos
-      personales de los espectadores ni de los seguidores.</p>
+      personales de los espectadores ni de los seguidores. La única excepción es el texto de los comentarios
+      públicos de Instagram: la app lo lee, pero no guarda el nombre de quien lo escribió (solo lo mira, en
+      el momento, para apartar las respuestas del propio creador).</p>
 
     <h2>Solo lectura</h2>
-    <p>La app pide únicamente permisos de lectura y no puede publicar, modificar ni borrar nada en ninguna
-      de las cuentas:</p>
+    <p>La app solo lee. No publica, no comenta, no contesta, no modifica ni borra nada en ninguna de las
+      cuentas. Estos son los permisos que pide:</p>
     <ul>
       <li>YouTube: <code>youtube.readonly</code> y <code>yt-analytics.readonly</code>.</li>
-      <li>Instagram: <code>instagram_basic</code> e <code>instagram_manage_insights</code>.</li>
+      <li>Instagram: <code>instagram_basic</code>, <code>instagram_manage_insights</code> e
+        <code>instagram_manage_comments</code>. Este último permitiría también contestar, ocultar o borrar
+        comentarios, pero la app solo lo usa para leerlos.</li>
       <li>TikTok: <code>user.info.basic</code>, <code>user.info.profile</code>,
         <code>user.info.stats</code> y <code>video.list</code>.</li>
     </ul>
